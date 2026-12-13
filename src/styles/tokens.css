@@ -1,0 +1,47 @@
+:root {
+  /* Warm Espresso & Sandstone Slate Palette */
+  --bg-canvas: #181512;
+  --bg-base: #201c18;
+  --bg-surface-low: #25201b;
+  --bg-surface: #2c2620;
+  --bg-surface-card: #28231e;
+  --bg-surface-high: #332c26;
+  --bg-surface-highest: #3e352e;
+  --bg-surface-bright: #493f37;
+
+  --text-primary: #efe9df;
+  --text-on-surface: #e4ddd0;
+  --text-secondary: #c7bcab;
+  --text-muted: #9d9282;
+  --outline: #847a6c;
+  --outline-variant: #4d443b;
+
+  /* Warm, Soothing Status & Data Accents */
+  --cyan: #e2a856;
+  --cyan-bright: #f0be73;
+  --cyan-dim: #cc9240;
+  --cyan-bg: rgba(226, 168, 86, 0.13);
+
+  --amber: #e59a49;
+  --amber-bright: #f2ae63;
+  --amber-bg: rgba(229, 154, 73, 0.14);
+
+  --coral: #de7364;
+  --coral-error: #e68273;
+  --coral-deep: #6b2922;
+  --coral-bg: rgba(222, 115, 100, 0.14);
+
+  --mint: #72b685;
+  --mint-bright: #8aca9c;
+  --mint-bg: rgba(114, 182, 133, 0.14);
+
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-body: 'Lexend', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --border-subtle: 1px solid rgba(166, 150, 128, 0.18);
+  --border-strong: 1px solid rgba(226, 168, 86, 0.32);
+}
